@@ -56,3 +56,15 @@ Nov 27
 
 https://www.youtube.com/watch?v=FAgmR9VV0GQ
  Amazon Bedrock for Beginners – From First Prompt to AI Agent (Full Tutorial) 
+ 
+Nov 30
+
+https://app.pluralsight.com/ilx/video-courses/aws-certified-ai-practitioner-ai-ml-fundamentals/course-overview
+AWS Certified AI Practitioner (AIF-C01): Fundamentals of AI and ML
+AWS Manage AI/ML Services and Applications
+Unpacking Amazon SageMaker
+
+
+https://www.youtube.com/watch?v=b3Swj1hc5rY
+AWS re:Invent 2023 - Enhance your document workflows with generative AI (AIM213)
+
