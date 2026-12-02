@@ -68,3 +68,15 @@ Unpacking Amazon SageMaker
 https://www.youtube.com/watch?v=b3Swj1hc5rY
 AWS re:Invent 2023 - Enhance your document workflows with generative AI (AIM213)
 
+Dec 1
+
+https://app.pluralsight.com/ilx/video-courses/aip-c01-ai-safety-security-governance/course-overview
+Inplementing Input and Output Safety Controls
+Demo
+
+Dec 2
+https://app.pluralsight.com/learning-paths/6e250134-86a6-4fbf-b3b8-6a861df212be
+All Exam Questions Review parts.
+
+
+https://www.youtube.com/watch?v=UXEPZjltGSc
