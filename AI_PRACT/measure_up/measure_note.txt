@@ -1,0 +1,23 @@
+AWS Truster Advisor: entire AWS enviroment, security, not specifically related to AI/ML
+
+Amazon Inspector: security assessment, vulnerabilities, deviations from best practices
+
+Guardrails for Amazon Bedrock: safety and compliance
+
+Amazon Personalize: create personalized recommendations
+
+Amazon SageMaker Clarify: model explainability and transparency, identify bias, ensure fairness and gaining customer trust
+
+Generative AI Security Scoping Matrix: a governance framework
+
+Media synthesis: generate personalized marketing content
+
+AWS Glue Data Catalog: create a centralized metadata repository, discovers, catalogs and track data assets
+
+AWS Lake Formation: helps manage and secure the data catalog
+
+Human-centered: tailored narrative of key factors
+
+Complex queries: chain-of-thought
+
+Asynchronous: near-real time
