@@ -90,3 +90,8 @@ https://app.pluralsight.com/ilx/video-courses/ethics-bias-in-artificial-intellig
 Dec 7
 Artificial Intelligence Essentials: Responsible AI
 https://app.pluralsight.com/ilx/video-courses/artificial-intelligence-essentials-responsible-ai/course-overview
+
+Dec 8
+
+Generative AI Privacy and Safety for Developers
+https://app.pluralsight.com/ilx/video-courses/developers-generative-ai-data-privacy-safe-use/course-overview
