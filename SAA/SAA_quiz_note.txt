@@ -1,0 +1,79 @@
+What can be a Principal in a resource-based policy:
+
+Principal	Example
+AWS account	"AWS": "arn:aws:iam::111122223333:root"
+IAM user	"AWS": "arn:aws:iam::111122223333:user/anna"
+IAM role	"AWS": "arn:aws:iam::111122223333:role/MyAppRole"
+Role session or federated user	An assumed-role session ARN
+AWS service	"Service": "ec2.amazonaws.com"
+Everyone	"*" (public, so use it with care)
+
+
+A trust policy says who is allowed to assume the role
+{
+  "Version": "2012-10-17",
+  "Statement": [{
+    "Effect": "Allow",
+    "Principal": { "Service": "ec2.amazonaws.com" },
+    "Action": "sts:AssumeRole"
+  }]
+}
+
+Permissions policy on the role (identity-based). It says what the role may do. It has no Principal.
+{
+  "Version": "2012-10-17",
+  "Statement": [{
+    "Effect": "Allow",
+    "Action": "s3:GetObject",
+    "Resource": "arn:aws:s3:::scandishop-bilder/bilder/*"
+  }]
+}
+
+Bucket policy (resource-based). This is where the role is the Principal. It is attached to the bucket and says who may read.
+
+{
+  "Version": "2012-10-17",
+  "Statement": [{
+    "Sid": "AllowAppRoleToRead",
+    "Effect": "Allow",
+    "Principal": { "AWS": "arn:aws:iam::250961367330:role/bo-role-app" },
+    "Action": "s3:GetObject",
+    "Resource": "arn:aws:s3:::scandishop-bilder/bilder/*"
+  }]
+}
+
+Here is a complete example, using your bucket scandishop-bilder. It lets an identity read and list the bilder/ folder and nothing else.
+s3:ListBucket is an action on the bucket, not on the objects inside it. The Resource can only be the bucket ARN, arn:aws:s3:::scandishop-bilder. It can't point at a folder like bilder/*, so Resource alone can't limit the listing to one folder. The s3:prefix condition checks the prefix parameter in the list request. With it, S3 returns only keys that start with bilder/. Without it, the policy allows listing every key in the bucket.
+
+This has a side effect. The condition is checked against the request's prefix value, so a request with no prefix, such as a plain aws s3 ls s3://scandishop-bilder, is denied. The client must list with --prefix bilder/:
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "ReadBilderObjects",
+      "Effect": "Allow",
+      "Action": "s3:GetObject",
+      "Resource": "arn:aws:s3:::scandishop-bilder/bilder/*"
+    },
+    {
+      "Sid": "ListBilderFolder",
+      "Effect": "Allow",
+      "Action": "s3:ListBucket",
+      "Resource": "arn:aws:s3:::scandishop-bilder",
+      "Condition": {
+        "StringLike": { "s3:prefix": "bilder/*" }
+      }
+    },
+    {
+      "Sid": "DenyDeleteEverywhere",
+      "Effect": "Deny",
+      "Action": "s3:DeleteObject",
+      "Resource": "*"
+    }
+  ]
+}
+
+
+
+
+

@@ -1,0 +1,40 @@
+1. B 
+trust a instance, permissions policy attached on a resouce
+
+2. B. C*
+The trust policy decides who may assume the role. Lambda must be named as a principal
+(lambda.amazonaws.com). A is wrong because sts:AssumeRole belongs in the trust policy, not in
+the permissions policy. C applies to EC2 only. D limits permissions and does not change who can
+assume the role.
+
+3. C
+
+4. C
+
+5. B
+
+6. A
+
+7. C
+
+8. A. B
+
+9*. D
+Roles with STS give temporary credentials that expire and can be revoked by changing the trust
+policy. A creates long-lived credentials. B is insecure and gives too much access. D does not reach
+the other accounts and a group in the management account does not give access to logs in member
+accounts.
+
+10. B
+
+11. A, D
+
+12. A
+
+13. C
+
+14. A, B
+
+15.
+
+

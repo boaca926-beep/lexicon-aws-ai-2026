@@ -2,5 +2,94 @@ Nov 16
 https://app.pluralsight.com/ilx/video-courses/aws-certified-ai-practitioner-ai-ml-fundamentals/course-overview
 Introducing Basic AI and ML Concepts
 
+Nov 17
+https://app.pluralsight.com/ilx/video-courses/aif-co1-generative-ai-fundamentals/course-overview
+
+Nov 18
+https://app.pluralsight.com/ilx/video-courses/aws-certified-ai-practitioner-foundation-models-application/course-overview
+Applications of Foundation Models
+
+Nov 19
+https://www.youtube.com/watch?v=zyphIEt55lE
+ A Builder's Guide: Getting Started with Generative AI with Du'An Lightfoot 
+ 
+https://github.com/labeveryday-cloud-projects/cfn-bedrock-notify
+
+https://www.youtube.com/watch?v=MZKkuHbCgdQ
+ Best practices for high-performance models and GenAI applications 
+ 
+ 
+Nov 24
+https://app.pluralsight.com/ilx/video-courses/aws-certified-ai-practitioner-foundation-models-application/course-overview
+
+https://app.pluralsight.com/ilx/video-courses/best-practices-prompt-engineering/course-overview
+Prompt Engineering Best Practices
+
+https://www.youtube.com/watch?v=-Hjw0_PMyfQ
+Learn Better Prompt Engineering in 7 Minutes 
+
+Nov 25
+
+https://app.pluralsight.com/ilx/video-courses/generative-ai-hallucinations-retrieval-reliability/course-overview
+Generative AI Hallucinations and Retrieval Reliability
+
+https://app.pluralsight.com/ilx/video-courses/32614840-8a98-4a0d-9412-a4565ad1433f/5f57eafd-3210-4293-a486-2416b6824876/850445b6-4343-45c5-865e-8b4219a1074d
+Evaluating Foundation Model Performance
+github included
 
 
+https://app.pluralsight.com/ilx/video-courses/1c3fe114-e4b4-4559-8907-be7225bdf1d6/38141455-7644-4b61-a62e-8cb29cd3d5e8/6b820cb0-9bdb-4971-8d09-b5445fcc28ac
+Evaluating foundation model outputs
+
+Nov 26
+
+!!!! https://app.pluralsight.com/ilx/video-courses/amazon-bedrock-building-genai-applications/course-overview
+Building Generative AI Applications with Amazon Bedrock
+
+https://app.pluralsight.com/ilx/video-courses/integrating-ai-agents-enterprise-systems/course-overview
+Integrating AI Agents in Enterprise Systems
+
+https://app.pluralsight.com/ilx/video-courses/clips/fa5162bd-d37c-4b5d-a083-fa7c11123c58
+Building Generative AI Applications with Amazon Bedrock
+
+Nov 27 
+
+https://www.youtube.com/watch?v=FAgmR9VV0GQ
+ Amazon Bedrock for Beginners – From First Prompt to AI Agent (Full Tutorial) 
+ 
+Nov 30
+
+https://app.pluralsight.com/ilx/video-courses/aws-certified-ai-practitioner-ai-ml-fundamentals/course-overview
+AWS Certified AI Practitioner (AIF-C01): Fundamentals of AI and ML
+AWS Manage AI/ML Services and Applications
+Unpacking Amazon SageMaker
+
+
+https://www.youtube.com/watch?v=b3Swj1hc5rY
+AWS re:Invent 2023 - Enhance your document workflows with generative AI (AIM213)
+
+Dec 1
+
+https://app.pluralsight.com/ilx/video-courses/aip-c01-ai-safety-security-governance/course-overview
+Inplementing Input and Output Safety Controls
+Demo
+
+Dec 2
+https://app.pluralsight.com/learning-paths/6e250134-86a6-4fbf-b3b8-6a861df212be
+All Exam Questions Review parts.
+
+https://www.youtube.com/watch?v=UXEPZjltGSc
+
+Dec 3
+https://app.pluralsight.com/ilx/video-courses/ac98f4d7-66d6-4656-8fc7-64785c12c31e/52062b08-2432-4b09-910e-16d0af46d2e4/0d5e5480-4bb8-4ebf-8135-49cd370fc7c7
+
+https://app.pluralsight.com/ilx/video-courses/ac98f4d7-66d6-4656-8fc7-64785c12c31e/948504f1-df07-4d06-b1a5-b3122d1e6910/99e87409-99f7-4940-87af-c7211f9389f4
+
+https://app.pluralsight.com/ilx/video-courses/ethics-bias-in-artificial-intelligence-explained/course-overview
+
+Dec 7
+Artificial Intelligence Essentials: Responsible AI
+https://app.pluralsight.com/ilx/video-courses/artificial-intelligence-essentials-responsible-ai/course-overview
+
+Responsible Generative AI: Safety and Compliance
+https://app.pluralsight.com/ilx/video-courses/responsible-generative-ai-safety-compliance/course-overview

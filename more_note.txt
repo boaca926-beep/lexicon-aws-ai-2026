@@ -1,4 +1,4 @@
-1. AWS IAM Identity Center
+1. Lexicon sandbox
 https://lexicon.awsapps.com/start 
 
 2. AWS documents
@@ -10,9 +10,7 @@ https://draw.io
 4. Sammafattning
 https://devtomas22.github.io/awscourse/
 
-5. sandbox
-
-6. sharedpoint
+5. sharedpoint
 https://utbaf.sharepoint.com/sites/AWSCloudochAI2026
 
 AWS CloudShell
@@ -58,4 +56,4 @@ Certifiering booking code
 AI Practitioner: 
 
 https://www.youtube.com/watch?v=TXKAm5fifeo
-AWS Certification: COMPLETE Guide to Remote Proctored Exams with PearsonVUE OnVUE 
+ AWS Certification: COMPLETE Guide to Remote Proctored Exams with PearsonVUE OnVUE 

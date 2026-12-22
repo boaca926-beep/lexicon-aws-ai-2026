@@ -1,0 +1,13 @@
+AWS Well-Architected Framework - AWS Well-Architected Framework
+https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html
+
+AWS Certified Solutions Architect - Associate (SAA-C03)
+https://docs.aws.amazon.com/pdfs/aws-certification/latest/solutions-architect-associate-03/solutions-architect-associate-03.pdf#solutions-architect-associate-03
+
+WA framework
+https://docs.aws.amazon.com/pdfs/wellarchitected/latest/framework/wellarchitected-framework.pdf#framework
+page 1-30
+
+https://aws.amazon.com/architecture/well-architected/
+
+https://cidr.xyz/
