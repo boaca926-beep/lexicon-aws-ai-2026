@@ -1,0 +1,21 @@
+#!/bin/bash
+
+PROFILE="AWSAdministratorAccess-250961367330"
+
+# If the SSO session is missing or expired, start the login.
+# --use-device-code prints a link and code; approve them in your browser,
+# then the script continues.
+if ! aws sts get-caller-identity --profile "$PROFILE" >/dev/null 2>&1; then
+  echo "SSO session missing or expired. Starting login..."
+  aws sso login --profile "$PROFILE" --use-device-code --no-browser || {
+    echo "Login failed"
+    exit 1
+  }
+fi
+
+ACCOUNT=$(aws sts get-caller-identity --profile "$PROFILE" --query Account --output text) || {
+  echo "No valid credentials after login"
+  exit 1
+}
+
+echo "Logged in to account: $ACCOUNT"

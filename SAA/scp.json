@@ -1,0 +1,8 @@
+{
+	"Effect": "Deny",
+	"NotAction": ["iam:*", "route53:*", "support:*"],
+	"Resource": "*",
+	"Condition": {
+		"StringNotEquals": { "aws:RequestedRegion": "eu-north-1" }
+	}
+}
