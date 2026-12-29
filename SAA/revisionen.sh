@@ -40,3 +40,4 @@ aws iam get-role --role-name $ROLE --profile "$PROFILE" --query Role.AssumeRoleP
 
 #aws iam list-roles --path-prefix /aws-reserved/sso.amazonaws.com/ --max-items 1 --profile "$PROFILE"
 
+## Create a SCP roof
