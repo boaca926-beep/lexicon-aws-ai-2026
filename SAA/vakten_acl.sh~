@@ -1,0 +1,17 @@
+# Couple the security and try it
+# Turns on sampled requests and CloudWatch metrics, and appends MetricName=bo-vakten, which names the metric in CloudWatch. 
+# VC is the visibility config in CLI shorthand, a comma-separated list of key=value pairs
+VC=SampledRequestsEnabled=true,CloudWatchMetricsEnabled=true
+VC=$VC,MetricName=bo-vakten
+
+# Create ACL
+ACL=$(aws wafv2 create-web-acl --name bo-vakten --scope REGIONAL \
+	  --default-action Allow={} --rules file://regler.json \
+	  --visibility-config $VC --query Summary.ARN --output text)
+
+# Removes everything up to the last / in the ARN, leaving the Web ACL ID. The ARN has the form arn:aws:wafv2:eu-north-1:<account>:regional/webacl/<name>/<id>
+#ID=${ACL##*/}
+
+# Attaches the ACL to the stage. The resource ARN arn:aws:apigateway:eu-north-1::/restapis/$API/stages/prod points at that stage.
+#aws wafv2 associate-web-acl --web-acl-arn $ACL --resource-arn \
+#    arn:aws:apigateway:eu-north-1::/restapis/$API/stages/prod

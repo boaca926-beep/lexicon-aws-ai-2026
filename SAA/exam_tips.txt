@@ -53,3 +53,30 @@
 * Anything related to needing to offload credential or secrets management, or if there's something wanting automatic password rotations for managed services like RDS or Aurora, this is a perfect use case for Secrets Manager.
 
 * If you're having to choose between Secrets Manager or Parameter Store to store your secret data, cost and automatic rotations are likely going to be the primary factors. If cost is the issue, you want to probably go with Parameter Store. If you need automatic rotations, well, that's not supported in Parameter Store, so you would immediately want to think Secrets Manager.
+
+Securing and Monitoring Workloads
+* It works with Route 53‑hosted zones for DNS. It automatically protects CloudFront distributions, and it works with Global Accelerator standard accelerators by default. All of these are leveraging Shield Standard by default for DDoS protection. 
+
+* Shield Advanced is designed to provide enhanced protection against large‑scale DDoS attacks, remember. In addition to that, remember you can only directly integrate ELBs with Shield Advanced. Standard does not cover these resources, so that is a key indicator immediately. And then finally, you also cannot protect the DNS system because it's managed by a third‑party infrastructure. If it was within Route 53, it would fall under Shield Standard.
+
+* WAF, HTTP and HTTPS. You can place it in front of Application Load Balancers, Amazon API Gateway. You can place it in front of your Amazon CloudFront distributions, and you can use it with AppSync and your Cognito user pools. Pretty much anything that could leverage Layer 7 traffic can be protected with this service.
+
+* You can also use a rate‑based rule statement to allow you to limit requests when they're coming in at too fast of a rate.
+
+* Web exploits: SQL injection, cross‑site scripting, etc.
+
+* AWS Network Firewall, is perfect if you have any scenario where you need to replace an existing traffic inspection and traffic filtering solution with some type of managed solution in AWS. 
+
+* AWS Firewall Manager. Existing rules automatically will be applied to new resources that are being used and managed. So for instance, if you have a common set of WAF rules that are already created and in place and you have a new account that gets added to your org and you're enabling AWS WAF in it, well it's going to go ahead and say, hey, this is managed. You have to have these rules in place. I will apply them for you. So in other words, it allows you to very easily maintain compliance and regulation requirements. The big thing to keep an eye out on the exam for using this is anytime they mention the need for multi‑account organizational WAF rules or Network Firewall rules, this is a perfect scenario to use this particular service.
+
+* AWS Firewall Manager. If you need to centrally manage WAF rules, Network Firewall rules or even security groups for an org, AWS Firewall Manager is the choice you should be considering. 
+
+* Amazon Inspector. Just think, Amazon Inspector if you ever have a scenario where you need regular security scans across numerous instances or lambda functions. Also do your best to remember that you can trigger EventBridge automations using the findings that are generated from this service. 
+
+* Amazon GuardDuty. It is common to set up a delegated admin account in your organization to act as the Amazon GuardDuty centralized account for reporting.
+
+* Amazon Macie. On the exam, this service is going to be great for you trying to meet compliance frameworks like HIPAA, PCI, and GDPR. If you see any of those specific to S3, I would immediately at least consider including Amazon Macie in my solution. It is going to be a perfect tool choice for discovering PII or PCI within Amazon S3 buckets. 
+
+* AWS Security Hub. If you need to centralize findings from many accounts for these particular compliance frameworks, I would immediately consider this service. With that being said, it's important to understand it's perfect for having a single place to view security alerts across accounts, but it does not do anything about them. You still have to take action using those services or some other service. This is simply meant to be a hub for your security alerts and your findings.
+
+* AWS Audit Manager. On the exam, a great indicator for this service is anything regarding HIPAA or things like GDPR where you have compliance and it's asking you about continuous auditing and automating audit reports. If I had to pick one of those, automating audit reports is going to be perfect for this service.

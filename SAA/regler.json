@@ -1,0 +1,52 @@
+[
+  {
+    "Name": "blockera-skanner",
+    "Priority": 0,
+    "Action": { "Block": {} },
+    "Statement": {
+      "RegexMatchStatement": {
+        "RegexString": "skanner",
+        "FieldToMatch": { "SingleHeader": { "Name": "user-agent" } },
+        "TextTransformations": [ { "Priority": 0, "Type": "LOWERCASE" } ]
+      }
+    },
+    "VisibilityConfig": {
+      "SampledRequestsEnabled": true,
+      "CloudWatchMetricsEnabled": true,
+      "MetricName": "skanner"
+    }
+  },
+  {
+    "Name": "aws-sqli",
+    "Priority": 1,
+    "OverrideAction": { "None": {} },
+    "Statement": {
+      "ManagedRuleGroupStatement": {
+        "VendorName": "AWS",
+        "Name": "AWSManagedRulesSQLiRuleSet"
+      }
+    },
+    "VisibilityConfig": {
+      "SampledRequestsEnabled": true,
+      "CloudWatchMetricsEnabled": true,
+      "MetricName": "sqli"
+    }
+  },
+  {
+    "Name": "begransa-takt",
+    "Priority": 2,
+    "Action": { "Block": {} },
+    "Statement": {
+      "RateBasedStatement": {
+        "Limit": 10,
+        "EvaluationWindowSec": 60,
+        "AggregateKeyType": "IP"
+      }
+    },
+    "VisibilityConfig": {
+      "SampledRequestsEnabled": true,
+      "CloudWatchMetricsEnabled": true,
+      "MetricName": "takt"
+    }
+  }
+]
