@@ -32,3 +32,18 @@
 
 * Key never leave KMS
 
+* Så fungerar det (envelope encryption):
+
+	Du väljer en KMS key när du skapar volymen (AWS managed key aws/ebs eller en egen customer managed key).
+	EBS ber KMS skapa en data key.
+	KMS returnerar data key i två former: i klartext och krypterad med din KMS key.
+	EBS använder data key i klartext för att kryptera volymens data. Själva krypteringen görs av EC2-värden (hårdvaran), inte av KMS.
+	Den krypterade data key sparas tillsammans med volymens metadata. Klartextnyckeln finns bara i minnet på värden.
+	När volymen ska användas skickas den krypterade data key till KMS, som dekrypterar den om du (eller instansens roll) har behörighet.
+	Vad som sparas var:
+
+	KMS key: stannar i KMS och lämnar aldrig tjänsten i klartext (skyddad av HSM:er). Du kan inte exportera den.
+	Krypterad data key: sparas av EBS.
+	Data: krypterad på volymen.
+	Därför är KMS-behörigheter viktiga: utan kms:Decrypt (via key policy/IAM eller grants) kan volymen inte startas, även om du har rätt att använda EC2.
+

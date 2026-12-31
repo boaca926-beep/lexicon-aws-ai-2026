@@ -1,3 +1,5 @@
+AWS Console: lexicon.awsapps.com/start
+
 AWS Well-Architected Framework - AWS Well-Architected Framework
 https://docs.aws.amazon.com/wellarchitected/latest/framework/framework.html
 
